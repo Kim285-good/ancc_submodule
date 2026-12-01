@@ -1,0 +1,6 @@
+[submodule "ancc"]
+	path = ancc
+	url = https://github.com/Kim285-good/ancc.git
+[submodule "ancc_admin"]
+	path = ancc_admin
+	url = https://github.com/Kim285-good/ancc_admin.git
